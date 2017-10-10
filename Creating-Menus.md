@@ -43,6 +43,16 @@ function MyMenu:Init(root)
 end
 ```
 
+** More possible functions: **
+
+
+```lua
+function MyMenu:Close()
+--do something
+end
+```
+The function will be called whenever the menu gets closed(be careful in this stage the menu items are destroyed)
+
 The function where you would create your items, can be removed if you create the items from a json/xml file
 
 ```lua
