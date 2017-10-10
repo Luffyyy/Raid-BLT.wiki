@@ -1,3 +1,5 @@
+Read this before beginning reading: https://github.com/ModWorkshop/Raid-BLT/wiki/Creating-Menus
+
 There multiple ways to create items, we will focus on the lua method, Json is really similar in the item creation, you can learn here what each parameter does, just remember that in Json/XML callbacks and value setting is different.
 
 I'll probably create examples for Json and XML.
@@ -11,12 +13,12 @@ There are parameters that most items have we will list them here:
 * `text` The text of the item.
 * `localize` Should the text that was given be localized, true or false[true by default]
 * `callback` A function(not a string like in pd2) that would be called after the item was pressed/got value changed/etc with two arguments: value and item.
-* `x_offset` X offset of the item, this will add to the x that item is set to.
+* `x_offset` X offset of the item, this will add to the x position that item is set to.
 * `y_offset` Same as X offset just for Y.
-* `index` The position in the menu of the item, 1 is first.
+* `index` The position in the menu of the item, 1 is first[default is always last item]
 * `ignore_align` Should the Align function ignore this item(this would allow you to set a custom position for the item using the x and y parameters)
 * `x` X position
-* `Y` Y position
+* `y` Y position
 * `w` Width of the item*
 * `h` Height of the item*
 * `alpha` The opacity of the item, 0 to 1.
@@ -33,6 +35,26 @@ Buttons mostly need a text and a callback so for example(this should be in your 
     self:Button({
         name = "my_button",
         text = "button_name",
+        callback = callback(self, self, "button_clbk")
+    })
+    self:RoundedButton({
+        name = "my_button2",
+        text = "button_name2",
+        callback = callback(self, self, "button_clbk")
+    })
+    self:LongRoundedButton({
+        name = "my_button3",
+        text = "button_name3",
+        callback = callback(self, self, "button_clbk")
+    })
+    self:RoundedButton2({
+        name = "my_button4",
+        text = "button_name4",
+        callback = callback(self, self, "button_clbk")
+    })
+    self:LongRoundedButton2({
+        name = "my_button5",
+        text = "button_name5",
         callback = callback(self, self, "button_clbk")
     })
 ```
@@ -82,15 +104,15 @@ same as Toggle just a little different looking, unused by the game.
         end,
         value = "some value",
         items = {
-            {text = "one", value = "some value"},
+            {text = "one", value = "some value", something_else = true},
             {text = "two", value = {"a table value!"}}
         }
     })
 ```
-** Callback is different here just to show an example, you don't have to write it like this **
+**Callback is different here just to show an example, you don't have to write it like this**
 
 * `value` The selected value of the multichoice, has to be the exact value.
-* `items` A table that has the items that the multichoice can have, each item has a text and a value.
+* `items` A table that has the items that the multichoice can have, each item is a table that has a text and a value.
 
 # Labels
 labels are like the divider from pd2 BLT you could say, there's `Label` `Title` and `SubTitle`
