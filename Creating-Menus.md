@@ -1,5 +1,8 @@
-In Raid the menu system has changed, the menu items from payday 2 are not used anymore and so in Raid BLT we had to rework the custom menu creation.
+In Raid the menu system has changed, the menu items from payday 2 are not used anymore and menu nodes are now just one in every menu making the old system of menu building broken.
 
+so in Raid BLT we had to rework the custom menu creation.
+
+# So let's begin:
 to create menus in Raid BLT you'll need to first of all hook into the script "lib/managers/menu/menucomponentmanager" in your mod.txt like so:
 ```json
 {
@@ -20,7 +23,6 @@ Hooks:Add("MenuComponentManagerInitialize", "MyMenu.MenuComponentManagerInitiali
     RaidMenuHelper:CreateMenu({
 		name = "my_menu",
 		name_id = "my_menu_name_id",
-		back_callback = "perform_blt_save",
         	inject_menu = "blt_options",
 		inject_after = "network",
         	class = MyMenu 
@@ -60,6 +62,6 @@ In this part we hook into menu component manager(important class for menus) init
 * `inject_menu` The menu name that the button of the menu should be injected to, if you create an options menu, you should keep it blt_options.
 * `class` The class we made at the beginning, we have to define it so the game can initialize the class and that our items would be created.
 ### other parameters:
-* `back_callback` Functions(separated by a space) that are defined in MenuCallbackHandler that would call when the menu gets closed(might be broken currently in raid)
+* `back_callback` Functions(separated by a space) that are defined in MenuCallbackHandler that would call when the menu gets closed(might be broken currently in raid), you can also create a function in the class named 'Close' this will be called whenever the menu gets actually closed.
 * `inject_list` Used to inject the button into a list(like in main menu or options menu start, blt_options for example is injected into 'raid_menu_left_options')
 * `inject_after` Used by inject_list to determine after which button should the button be injected
