@@ -13,7 +13,8 @@ to create menus in Raid BLT you'll need to first of all hook into the script "li
 }
 ```
 Of course don't forget to create the script which is in our case 'MyMenu.lua'
-Template:
+
+Here's a template we will go over:
 ```lua
 MyMenu = MyMenu or class(BLTMenu)
 function MyMenu:Init(root) 
