@@ -43,8 +43,7 @@ function MyMenu:Init(root)
 end
 ```
 
-** More possible functions: **
-
+**More possible functions:**
 
 ```lua
 function MyMenu:Close()
@@ -52,6 +51,8 @@ function MyMenu:Close()
 end
 ```
 The function will be called whenever the menu gets closed(be careful in this stage the menu items are destroyed)
+
+There are also align functions that you can see in base/res/ui/BLTMenusBase.lua, those functions are more for people who know what they're doing.
 
 The function where you would create your items, can be removed if you create the items from a json/xml file
 
