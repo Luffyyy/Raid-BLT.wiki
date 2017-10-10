@@ -42,6 +42,7 @@ We inherit the BLTMenu class so we can use functions to create the items and tha
 function MyMenu:Init(root)
 end
 ```
+The function where you would create your items, can be removed if you create the items from a json/xml file
 
 **More possible functions:**
 
@@ -53,8 +54,6 @@ end
 The function will be called whenever the menu gets closed(be careful in this stage the menu items are destroyed)
 
 There are also align functions that you can see in base/res/ui/BLTMenusBase.lua, those functions are more for people who know what they're doing.
-
-The function where you would create your items, can be removed if you create the items from a json/xml file
 
 ```lua
 Hooks:Add("MenuComponentManagerInitialize", "MyMenu.MenuComponentManagerInitialize", function(self)
