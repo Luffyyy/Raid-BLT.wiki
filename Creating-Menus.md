@@ -25,7 +25,6 @@ Hooks:Add("MenuComponentManagerInitialize", "MyMenu.MenuComponentManagerInitiali
 		name = "my_menu",
 		name_id = "my_menu_name_id",
 		inject_menu = "blt_options",
-		inject_after = "network",
 		class = MyMenu 
 	})
 end)
