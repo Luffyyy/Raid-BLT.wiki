@@ -21,12 +21,12 @@ function MyMenu:Init(root)
 end
 
 Hooks:Add("MenuComponentManagerInitialize", "MyMenu.MenuComponentManagerInitialize", function(self)
-    RaidMenuHelper:CreateMenu({
+	RaidMenuHelper:CreateMenu({
 		name = "my_menu",
 		name_id = "my_menu_name_id",
-        	inject_menu = "blt_options",
+		inject_menu = "blt_options",
 		inject_after = "network",
-        	class = MyMenu 
+		class = MyMenu 
 	})
 end)
 ```
