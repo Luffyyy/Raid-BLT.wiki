@@ -93,6 +93,8 @@ same as Toggle just a little different looking, unused by the game.
 * `value` The value of the slider, a number.
 * `min` The minimum value the slider can have
 * `max` The maximum value the slider can have
+possible parameters:
+* `value_format` The format of the value, default is %.2f means numbers would have 2 floats(for example 1.00)
 
 # MultiChoice
 ```lua
