@@ -23,10 +23,10 @@ _do not use `\n` etc. here!_
 
 - `contact` (string) - Some form of contact details for your users to contact you from
 
-- `version` (string) - A version number that will be displayed in the in-game mod manager  
-_will be overwritten by the auot_updates module, if used._
+- `version` (string) - A version number that will be displayed in the mods list  
+_will be overwritten by the AutoUpdates module, if used._
 
-### Example:
+### Basic example:
 
 ```
 <table
@@ -41,7 +41,7 @@ _will be overwritten by the auot_updates module, if used._
 
 ### Advanced attributes:
 
-- `color` (color) - A special string for the background color for this mod's tile in the Mods List.  
+- `color` (color) - The color of this mod's tile in the mods list.  
 _example with white: `Color('ffffff')`_
 
 - `priority` (number) default: 0 - An integer up to 1000, that determines the order in which mods load. This should only be used for mods which act as dependencies for other mods.  
