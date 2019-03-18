@@ -57,11 +57,6 @@ _Depends on `global_key`_
 - `save_path`  (string) - This path will only be used by the Options-Module, if set.  
 _Does not affect `SavePath`!_
 
-- ~~`image` (string) - A path to a .png, .tga, or .dds file to be used as the image for this mod, relative to your mod folder~~  
-_not working for now_
-
-- ~~`dependencies`~~  
-_are these actually working in mod.xml? If yes, how to define a xml attribute so it gets parsed as table?_
 
 ### Advanced example:
 
