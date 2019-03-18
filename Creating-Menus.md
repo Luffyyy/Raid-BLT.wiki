@@ -79,22 +79,22 @@ end)
 The most important part, without this the game has no idea what your class is for.
 In this part we hook into menu component manager(important class for menus) init function and in the function itself we create our menu.
 
-### RaidMenuHelper:CreateMenu
+## RaidMenuHelper:CreateMenu(parameters)
 
-## Basic parameters
+### Basic parameters
 
-* `name` Name of your menu, will be used to open the menu using managers.raid_menu:open_menu function  
+- `name` Name of your menu, will be used to open the menu using managers.raid_menu:open_menu function  
 
-* `name_id` Localization key of the text that will be used on the button of your menu  
+- `name_id` Localization key of the text that will be used on the button of your menu  
 
-* `inject_menu` The menu name that the button of the menu should be injected to, if you create an options menu, you should keep it blt_options.  
+- `inject_menu` The menu name that the button of the menu should be injected to, if you create an options menu, you should keep it blt_options.  
 
-* `class` The class we made at the beginning, we have to define it so the game can initialize the class and that our items would be created.  
+- `class` The class we made at the beginning, we have to define it so the game can initialize the class and that our items would be created.  
 
-### Other parameters:
+## Advanced parameters
 
-* `back_callback` Functions(separated by a space) that are defined in MenuCallbackHandler that would call when the menu gets closed(might be broken currently in raid), you can also create a function in the class named 'Close' this will be called whenever the menu gets actually closed.  
+- `back_callback` Functions(separated by a space) that are defined in MenuCallbackHandler that would call when the menu gets closed(might be broken currently in raid), you can also create a function in the class named 'Close' this will be called whenever the menu gets actually closed.  
 
-* `inject_list` Used to inject the button into a list(like in main menu or options menu start, blt_options for example is injected into 'raid_menu_left_options')  
+- `inject_list` Used to inject the button into a list(like in main menu or options menu start, blt_options for example is injected into 'raid_menu_left_options')  
 
-* `inject_after` Used by inject_list to determine after which button should the button be injected  
+- `inject_after` Used by inject_list to determine after which button should the button be injected  
