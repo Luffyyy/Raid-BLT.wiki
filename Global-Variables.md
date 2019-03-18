@@ -1,5 +1,5 @@
 ## RequiredScript
-A variable containing the name and path of the Payday lua file that will be run, or was previously run.  
+A variable containing the name and path of the RaidWW2 lua file that will be run, or was previously run.  
 
 	Hook: lib/setups/gamesetup
 	File: my_mod.lua
