@@ -95,11 +95,39 @@ If you want to have dynamically generated sub-menus, bear in mind that each and 
 
 ## Advanced parameters
 
+- `args` (table) - An arguments table, which gets passed as second parameter to `Init()` while creating the menu. you can pass whatever you want in this.  
+
 - `inject_list` (boolean) default: false - Used to inject the button into a list(like in main menu or options menu start, blt_options for example is injected into 'raid_menu_left_options')  
 
 - `inject_after` (string) - Used by `inject_list` to determine after which button should the button be injected  
 
-- `args` (table) - An arguments table, which gets passed as second parameter to `Init()` while creating the menu. you can pass whatever you want in this.  
+## Full advanced example
+
+```lua
+MyMenu = MyMenu or class(BLTMenu)
+
+function MyMenu:Init(root, args)
+    local menu_id = args.menu_id
+    local data = args.data
+    -- create menu items
+end
+
+function MyMenu:Close() 
+    -- save options
+end
+
+Hooks:Add("MenuComponentManagerInitialize", "MyMenu.MenuComponentManagerInitialize", function(self)
+    local menu_id = "my_menu"
+    local other_data = 1
+    RaidMenuHelper:CreateMenu({
+        name = menu_id,
+        name_id = "my_menu_name_id",
+        inject_menu = "blt_options",
+        class = MyMenu,
+        args = {menu_id = menu_id, data = other_data}
+    })
+end)
+```
 
 ## Obsolete parameters
 
