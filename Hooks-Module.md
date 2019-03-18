@@ -20,8 +20,9 @@ It is an array of Hook-Elements and has no attributes at all.
 ### Advanced attributes
 
 - `post_init_clbk` (string) - Callback, which is called when post_init() is called. [OPT]  
-_See [auto_post_init and early_init attributes](Mod-Definition-File-(mod.xml)#advanced-attributes)_  
 _format: "table:function"_  
+
+_Also see [auto_post_init and early_init attributes](Mod-Definition-File-(mod.xml)#advanced-attributes) for more information_  
 
 ### Advanced example
 
