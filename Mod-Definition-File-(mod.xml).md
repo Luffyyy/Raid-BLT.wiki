@@ -68,6 +68,12 @@ _Virtually forces `cannot_be_disabled` to true by design, in some situations. De
 - `ignore_errors` (boolean) default: false - If set to true, the Raid-BLT will not output any error if your xml tries to load any non-existing modules [OPTIONAL]  
 _Does not affect any other errors_
 
+### Obsolete attributes
+
+- ~~`image` (string)~~ _Would set an image for the mods list, but can not be implemented for now_
+
+- ~~`auto_image_color` (boolean) default: false~~ _If set to true, would automatically tint the mods list background based on the data provided by `image`, but can therefore not be implemented too, for now_
+
 ### Advanced example:
 
 ```xml
