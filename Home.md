@@ -28,7 +28,10 @@ _This is a work-in-progress. some information might be out-of-date for now._
 	- [Lua Networking](Lua-Networking)
 	- [Network Hooks](Lua-Networking-Hooks)
 
-- Outdated
+- Outdated/Obsolete
+	- [Mod Definition File (mod.txt)](Mod-Definition-File-(mod.txt))
+	- [Automatic Updates (mod.txt)](Automatic-Updates-(mod.txt))
+	- [PaydayMods Mod Manager](PaydayMods-Mod-Manager)
 	- [Json Menus](lua/menu/json_menu.md)
 	- [Localization](lua/localization.md)
 	- [Delayed Calls](lua/delayed_calls.md)
