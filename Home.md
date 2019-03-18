@@ -29,6 +29,7 @@ _This is a work-in-progress. some information might be out-of-date for now._
 	- [Classes](Classes-Module)
 	- [Menu](Menu-Module)
 	- [Options](Options-Module)
+	- [ScriptReplacements](ScriptReplacements-Module)
 	- [Delayed Calls](Delayed-Calls)
 
 - Obsolete
