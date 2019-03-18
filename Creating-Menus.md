@@ -48,7 +48,7 @@ function MyMenu:Init(root)
 end
 ```
 
-The function where you would create your items, can be removed if you create the items from a json/xml file  
+The function where you would create your items, can be removed if you create the items using your mod.xml file  
 
 **More possible functions:**
 
