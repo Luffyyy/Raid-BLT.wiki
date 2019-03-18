@@ -79,7 +79,9 @@ end)
 The most important part, without this the game has no idea what your class is for.
 In this part we hook into menu component manager(important class for menus) init function and in the function itself we create our menu.
 
-### RaidMenuHelper:CreateMenu arguments
+### RaidMenuHelper:CreateMenu
+
+## Basic parameters
 
 * `name` Name of your menu, will be used to open the menu using managers.raid_menu:open_menu function  
 
