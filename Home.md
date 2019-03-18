@@ -4,6 +4,7 @@ _This is a work-in-progress. some information might be out-of-date for now._
 - XML: Mod Definition File
 	- [Mod Definition File (mod.xml)](Mod-Definition-File-(mod.xml))
 - XML: Mod Definition Modules
+	- [Hooks](Hooks-Module)
 - Lua: Magic Variables
 	- [Global Variables](Global-Variables)
 	- [Global Functions](Global-Lua-Functions)
@@ -23,7 +24,6 @@ _This is a work-in-progress. some information might be out-of-date for now._
 
 - Outdated
 	- [Classes](Classes-Module)
-	- [Hooks](Hooks-Module)
 	- [Keybinds](Keybinds-Module)
 	- [Localization](Localization-Module)
 	- [Menu](Menu-Module)
