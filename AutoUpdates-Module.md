@@ -43,29 +43,21 @@ _This is meant for the Raid-BLT's lua base, and should not be used by regular mo
 
 - `is_standalone` (boolean) default: true - Does effectively nothing. [OPT]  
 
-### Semi-Obsolete / Undocumented attributes
+### Untested attributes
 
-- `use_local_dir` (boolean) default: true - Should not be needed, would do untested stuff though. [OPT]  
+- `use_local_dir` (boolean) default: true -  [OPT]  
 
-- `use_local_path` (boolean) default: true - Should not be needed, would do untested stuff though. [OPT]  
+- `use_local_path` (boolean) default: true -  [OPT]  
 
-- `folder_name` (string) - Should not be needed, would do untested stuff though. [OPT]  
+- `folder_name` (string) -  [OPT]  
 
-- `install_directory` (string) - Should not be needed, would do untested stuff though. [OPT]  
+- `install_directory` (string) -  [OPT]  
 
-- `version_file` (string) - Should not be needed, would do untested stuff though. [OPT]  
+- `version_file` (string) -  [OPT]  
 
-- `manual_check` (boolean) default: false - Should not be needed, would do untested stuff though. [OPT]  
+- `manual_check` (boolean) default: false -  [OPT]  
 
-- `dont_delete` (boolean) default: false  - Should not be needed, would do untested stuff though. [OPT]  
-
-- `install` (function) - Should not be needed, would do untested stuff though. [OPT]  
-
-- `failed` (function) - Should not be needed, would do untested stuff though. [OPT]  
-
-- `done_callback` (function) - Should not be needed, would do untested stuff though. [OPT]  
-
-- `finish` (function) - Should not be needed, would do untested stuff though. [OPT]  
+- `dont_delete` (boolean) default: false  -  [OPT]  
 
 ## custom_provider element (untested)
 
@@ -91,10 +83,6 @@ _Format: "Table:Function"_
 - `page_url` (string) -  [OPT]  
 
 - `download_url` (string) -  [OPT]  
-
-- `has_page` (function) -  [OPT]  
-
-- `get_info` (function) -  [OPT]  
 
 ### Example
 
