@@ -31,7 +31,10 @@ This is the documentation for the Lua API of the Raid-BLT.
 	- [Lua Networking](Lua-Networking)
 	- [Network Hooks](Lua-Networking-Hooks)
 
+- Auto Updates Provider
+	- [ModWorkShop](https://modworkshop.net/)
+	- [PaydayMods Mod Manager](PaydayMods-Mod-Manager)
+
 - Obsolete
 	- [Mod Definition File (mod.txt)](Mod-Definition-File-(mod.txt))
 	- [Automatic Updates (mod.txt)](Automatic-Updates-(mod.txt))
-	- [PaydayMods Mod Manager](PaydayMods-Mod-Manager)
