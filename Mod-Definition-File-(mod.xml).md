@@ -9,25 +9,27 @@ Contains the basic information of your mod as attributes, and is a list of Modul
 
 ### Declaration
 
-`<table />`
+```xml
+<table />
+```
 
 ### Basic attributes
 
-- `name` (string) - The name of your mod [REQ]  
+- `name` (string) - The name of your mod [REQUIRED]  
 
-- `description` (string) - A description of your mod [OPT]  
+- `description` (string) - A description of your mod [OPTIONAL]  
 
-- `author` (string) - You, your collaborators, anybody who worked on the mod [OPT]  
+- `author` (string) - You, your collaborators, anybody who worked on the mod [OPTIONAL]  
 _Do not use `\n` etc. here!_
 
-- `contact` (string) - Some form of contact details for your users to contact you from [OPT]  
+- `contact` (string) - Some form of contact details for your users to contact you from [OPTIONAL]  
 
-- `version` (string) - A version number that will be displayed in the mods list [OPT]  
+- `version` (string) - A version number that will be displayed in the mods list [OPTIONAL]  
 _Will be overwritten by the [AutoUpdates-Module](AutoUpdates-Module), if used._
 
 ### Basic example
 
-```
+```xml
 <table
         name="MyBasicMod"
         description="This is my basic mod for Raid WW2!"
@@ -40,35 +42,35 @@ _Will be overwritten by the [AutoUpdates-Module](AutoUpdates-Module), if used._
 
 ### Advanced attributes
 
-- `color` (color) - The color of this mod's tile in the mods list [OPT]  
+- `color` (color) - The color of this mod's tile in the mods list [OPTIONAL]  
 
-- `priority` (number) default: 0 - An integer up to 1000, that determines the order in which mods load. This should only be used for mods which act as dependencies for other mods [OPT]  
+- `priority` (number) default: 0 - An integer up to 1000, that determines the order in which mods load. This should only be used for mods which act as dependencies for other mods [OPTIONAL]  
 _A higher number means earlier loading. The Raid-BLT itself has a priority of 1001, which is why you can't get any higher. You can load later than mods with a priority of 0, by using negative numbers, though. The only limit here is lua's number limit. If two mods have the same priority, the alphabetic order of the mod names decides, or eventually randomness_
 
-- `min_blt_version`  (number) default: 0 - If set, set mod will keep disabled until the installed Raid-BLT is updated [OPT]  
+- `min_blt_version`  (number) default: 0 - If set, set mod will keep disabled until the installed Raid-BLT is updated [OPTIONAL]  
 
-- `global_key` (string) - Raid-BLT will use this name to register your `BLTModExtended` instance under this global variable, if not existing [OPT]  
+- `global_key` (string) - Raid-BLT will use this name to register your `BLTModExtended` instance under this global variable, if not existing [OPTIONAL]  
 _If existing, see below!_
 
-- `merge_global` (boolean) default: false - If set to true, the Raid-BLT will assume the above defined already existing variable is a table, and will then merge this mod instance **with all its functions** into it [OPT]  
+- `merge_global` (boolean) default: false - If set to true, the Raid-BLT will assume the above defined already existing variable is a table, and will then merge this mod instance **with all its functions** into it [OPTIONAL]  
 _Depends on `global_key`_
 
-- `save_path`  (string) - This path will only be used by the [Options-Module](Options-Module), if set [OPT]  
+- `save_path`  (string) - This path will only be used by the [Options-Module](Options-Module), if set [OPTIONAL]  
 _Does not affect `SavePath`!_
 
-- `cannot_be_disabled` (boolean) default: false - If set to true, the mod cannot be disabled [OPT]  
+- `cannot_be_disabled` (boolean) default: false - If set to true, the mod cannot be disabled [OPTIONAL]  
 
-- `auto_post_init`  (boolean) default: true - If set to true, the Raid-BLT will automatically call `BLTModExtended:PostInitModules()` with no params, while loading the mod [OPT]  
+- `auto_post_init`  (boolean) default: true - If set to true, the Raid-BLT will automatically call `BLTModExtended:PostInitModules()` with no params, while loading the mod [OPTIONAL]  
 
-- `early_init`  (boolean) default: false - If set to true, the all modules will be loaded while actually loading the mod [OPT]  
+- `early_init`  (boolean) default: false - If set to true, the all modules will be loaded while actually loading the mod [OPTIONAL]  
 _Virtually forces `cannot_be_disabled` to true by design, in some situations. Depends on a manual call of `BLTModExtended:PostInitModules(ignored_modules)` or `auto_post_init` being kept true. ignored_modules must be a table of strings or just nil_  
 
-- `ignore_errors` (boolean) default: false - If set to true, the Raid-BLT will not output any error if your xml tries to load any non-existing modules [OPT]  
+- `ignore_errors` (boolean) default: false - If set to true, the Raid-BLT will not output any error if your xml tries to load any non-existing modules [OPTIONAL]  
 _Does not affect any other errors_
 
 ### Advanced example:
 
-```
+```xml
 <table
         name="MyAdvancedMod"
         description="This is my advanced mod for Raid WW2!"
