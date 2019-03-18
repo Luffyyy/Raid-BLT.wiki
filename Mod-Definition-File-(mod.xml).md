@@ -90,3 +90,12 @@ These attributes are used by the Baid-BLT itself, and should not be used by mod 
 - `auto_post_init`  (boolean) default: true - If set to true, the Raid-BLT will automatically call BLTModExtended:PostInitModules() with no params, while loading the mod.
 - `early_init`  (boolean) default: false - If set to true, the all modules will be loaded while actually loading the mod.  
 _Virtually forces `cannot_be_disabled` to true by design, in some situations. Depends a manual call of BLTModExtended:PostInitModules(ignored_modules) or auto_post_init being kept true. ignored_modules must be a table of strings or just nil_
+
+# Modules
+- [Classes](Classes-Module)
+- [Hooks](Hooks-Module)
+- [Keybinds](Keybinds-Module)
+- [Localization](Localization-Module)
+- [Menu](Menu-Module)
+- [Options](Options-Module)
+	- [AutoUpdates](AutoUpdates-Module)
