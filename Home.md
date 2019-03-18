@@ -7,6 +7,11 @@ This is the documentation for the Lua API of the Raid-BLT.
 	- [Keybinds](Keybinds-Module)
 	- [Localization](Localization-Module)
 	- [AutoUpdates](AutoUpdates-Module)
+- XML: Mod Definition Modules (Missing Documentation)
+	- [Classes](Classes-Module)
+	- [Menu](Menu-Module)
+	- [Options](Options-Module)
+	- [ScriptReplacements](ScriptReplacements-Module)
 - Lua: Magic Variables
 	- [Global Variables](Global-Variables)
 	- [Global Functions](Global-Lua-Functions)
@@ -20,16 +25,11 @@ This is the documentation for the Lua API of the Raid-BLT.
 	- [JSON](json)
 	- [Notifications](Notifications)
 	- [Utilities](Utilities)
+- Lua: General API (Missing Documentation)
+	- [Delayed Calls](Delayed-Calls)
 - Lua: Networking API
 	- [Lua Networking](Lua-Networking)
 	- [Network Hooks](Lua-Networking-Hooks)
-
-- Missin Documentation
-	- [Classes](Classes-Module)
-	- [Menu](Menu-Module)
-	- [Options](Options-Module)
-	- [ScriptReplacements](ScriptReplacements-Module)
-	- [Delayed Calls](Delayed-Calls)
 
 - Obsolete
 	- [Mod Definition File (mod.txt)](Mod-Definition-File-(mod.txt))
