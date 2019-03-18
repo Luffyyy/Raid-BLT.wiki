@@ -45,6 +45,8 @@ _This is meant for the Raid-BLT's lua base, and should not be used by regular mo
 
 ### Untested attributes
 
+These are basically obsolete as well, just use multiple mod.xml files instead, as described on top of this site.  
+
 - `use_local_dir` (boolean) default: true -  [OPT]  
 
 - `use_local_path` (boolean) default: true -  [OPT]  
