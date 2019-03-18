@@ -39,6 +39,11 @@ _This attribute may be required, when using "paydaymods" provider in an assets/m
 - `important` (boolean) default: false - Forces a notification popup while checking for updates at startup before enabling other mods, when there is an update available [OPT]  
 _This is meant for the Raid-BLT's lua base, and should not be used by regular mods_
 
+- `post_init_clbk` (string) - Callback, which is called when `HooksModule:post_init()` is called. [OPT]  
+_format: "table:function"_  
+
+_`BLTModExtended:PostInitModules()` bubbles down to each module's `:post_init()`. See [mod.xml's advanced-attributes](Mod-Definition-File-(mod.xml)#advanced-attributes) for more information_  
+
 ### Obsolete attributes
 
 - `is_standalone` (boolean) default: true - Does effectively nothing. [OPT]  
