@@ -42,6 +42,6 @@ _Virtually defaults to a "post" behaviour if unset_
 <hook source_file="lib/managers/menu/blackmarketgui" file="BlackMarketGUIStuff.lua" />
 ```
 
-#### Note
+## Note
 
 PersistScripts are deprecated.
