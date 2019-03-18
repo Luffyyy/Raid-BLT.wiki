@@ -87,10 +87,11 @@ _Does not affect any other errors_
 ```
 
 # Modules
-- [Classes](Classes-Module)
 - [Hooks](Hooks-Module)
-- [Keybinds](Keybinds-Module)
 - [Localization](Localization-Module)
+- [AutoUpdates](AutoUpdates-Module)
+missing:
+- [Classes](Classes-Module)
+- [Keybinds](Keybinds-Module)
 - [Menu](Menu-Module)
 - [Options](Options-Module)
-- [AutoUpdates](AutoUpdates-Module)
