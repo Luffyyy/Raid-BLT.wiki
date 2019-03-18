@@ -34,29 +34,34 @@ there are a few buttons which are all called by self:[ButtonName] : `Button`, `R
 
 Buttons mostly need a text and a callback so for example(this should be in your menu class you made in the previous guide):
 ```lua
-    self:Button({
+    self:MenuButton({
         name = "my_button",
         text = "button_name",
         callback = callback(self, self, "button_clbk")
     })
-    self:RoundedButton({
+    self:Button({
         name = "my_button2",
         text = "button_name2",
         callback = callback(self, self, "button_clbk")
     })
-    self:LongRoundedButton({
+    self:RoundedButton({
         name = "my_button3",
         text = "button_name3",
         callback = callback(self, self, "button_clbk")
     })
-    self:RoundedButton2({
+    self:LongRoundedButton({
         name = "my_button4",
         text = "button_name4",
         callback = callback(self, self, "button_clbk")
     })
-    self:LongRoundedButton2({
+    self:RoundedButton2({
         name = "my_button5",
         text = "button_name5",
+        callback = callback(self, self, "button_clbk")
+    })
+    self:LongRoundedButton2({
+        name = "my_button6",
+        text = "button_name6",
         callback = callback(self, self, "button_clbk")
     })
 ```
