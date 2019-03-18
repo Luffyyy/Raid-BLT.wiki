@@ -1,6 +1,6 @@
 
 A Hooks-Module defines the RaidWW2 files to hook and run a specified lua script after.  
-It is an array of Hook-Elements and has no attributes at all.  
+It is an array of Hook-Elements.  
 
 ### Declaration
 `<hooks />`
