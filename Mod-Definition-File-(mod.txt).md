@@ -1,3 +1,10 @@
+
+***
+
+**Usage of mod.txt is deprecated. You should use/migrate to [mod.xml](Mod-Definition-File-(mod.xml)) format instead.**
+
+***
+
 Your mod definition file is what the Payday 2 BLT uses to load your mod. It is a json-formatted text file in your mod directory.  
 To setup your definition, simply create a text file `mod.txt` in your mod directory, and setup your required basic details, hooks,
 persist-scripts, and keybinds.  
