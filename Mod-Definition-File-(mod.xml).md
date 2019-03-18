@@ -4,15 +4,14 @@ To begin with you Raid-BLT mod, simply create a text file, called `mod.xml` in y
 
 ## Base Mod Table
 
-The base definition for your mod. Contains the basic information of your mod. 
+The base definition for your mod.  
+Contains the basic information of your mod as attributes, and is a list of Modules. 
 
-### Declaration:
+### Declaration
 
-```
-<table />
-```
+`<table />`
 
-### Basic attributes:
+### Basic attributes
 
 - `name` (string) - The name of your mod
 
@@ -26,7 +25,7 @@ _do not use `\n` etc. here!_
 - `version` (string) - A version number that will be displayed in the mods list  
 _will be overwritten by the AutoUpdates module, if used._
 
-### Basic example:
+### Basic example
 
 ```
 <table
@@ -39,7 +38,7 @@ _will be overwritten by the AutoUpdates module, if used._
 </table>
 ```
 
-### Advanced attributes:
+### Advanced attributes
 
 - `color` (color) - The color of this mod's tile in the mods list.  
 _example with white: `Color('ffffff')`_
