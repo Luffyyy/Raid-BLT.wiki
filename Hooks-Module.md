@@ -22,7 +22,7 @@ It is an array of Hook-Elements and has no attributes at all.
 - `post_init_clbk` (string) - Callback, which is called when `BLTModExtended:PostInitModules()` is called. [OPT]  
 _format: "table:function"_  
 
-_See [mod.xml's advanced-attributes](Mod-Definition-File-(mod.xml)#advanced-attributes) for more information_  
+_`BLTModExtended:PostInitModules()` bubbles down to each module's `:post_init()`. See [mod.xml's advanced-attributes](Mod-Definition-File-(mod.xml)#advanced-attributes) for more information_  
 
 ### Advanced example
 
