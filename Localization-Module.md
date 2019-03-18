@@ -9,9 +9,9 @@ It is an array of Loc-Elements.
 
 ### Basic attributes
 
-- `directory` (string) - Directory/path relative to the mods directory which contains all the hooked files [REQ]  
+- `directory` (string) - Directory/path relative to the mods directory which contains all the hooked files [REQUIRED]  
 
-- `default` (string) - Defines the default file to use as fallback, when there are missing translations requested [OPT]  
+- `default` (string) - Defines the default file to use as fallback, when there are missing translations requested [OPTIONAL]  
 _Defaults to the very first one defined, if not set_
 
 ### Basic example
@@ -37,9 +37,9 @@ _(works too, but still has to be nested inside another <localization /> module a
 
 ### Attributes
 
-- `language` (string) - The RAIDWW2 script file to run the script in `file` after. [REQ]  
+- `language` (string) - The RAIDWW2 script file to run the script in `file` after. [REQUIRED]  
 
-- `file` (string) - The path to your Lua script to run. This is relative to your mod folder [REQ]  
+- `file` (string) - The path to your Lua script to run. This is relative to your mod folder [REQUIRED]  
 
 ### Example
 
