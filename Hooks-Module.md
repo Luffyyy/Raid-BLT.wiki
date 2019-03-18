@@ -19,10 +19,10 @@ It is an array of Hook-Elements and has no attributes at all.
 
 ### Advanced attributes
 
-- `post_init_clbk` (string) - Callback, which is called when post_init() is called. [OPT]  
+- `post_init_clbk` (string) - Callback, which is called when `BLTModExtended:PostInitModules()` is called. [OPT]  
 _format: "table:function"_  
 
-_Also see `BLTModExtended:PostInitModules()` in [mod.xml advanced-attributes](Mod-Definition-File-(mod.xml)#advanced-attributes) for more information_  
+_See [mod.xml's advanced-attributes](Mod-Definition-File-(mod.xml)#advanced-attributes) for more information_  
 
 ### Advanced example
 
