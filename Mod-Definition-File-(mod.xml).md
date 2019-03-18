@@ -98,4 +98,4 @@ _Virtually forces `cannot_be_disabled` to true by design, in some situations. De
 - [Localization](Localization-Module)
 - [Menu](Menu-Module)
 - [Options](Options-Module)
-	- [AutoUpdates](AutoUpdates-Module)
+- [AutoUpdates](AutoUpdates-Module)
