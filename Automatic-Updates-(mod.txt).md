@@ -1,4 +1,10 @@
 
+***
+
+**Usage of mod.txt is deprecated. You should use/migrate to [mod.xml](Mod-Definition-File-(mod.xml)) format and use it's AutoUpdates-Module, instead.**
+
+***
+
 The Payday 2 BLT has a feature that allows some mods to automatically update themselves from within Payday 2 itself.
 Any mod that is setup on the [Payday Mods Manager](http://manage.paydaymods.com/) will automatically be checked for updates when the game loads.  
 
