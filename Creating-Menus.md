@@ -20,7 +20,7 @@ Here's a template we will go over:
 ```lua
 MyMenu = MyMenu or class(BLTMenu)
 
-function MyMenu:Init(root) 
+function MyMenu:Init(root, args) 
     --do something
 end
 
@@ -43,7 +43,7 @@ MyMenu = MyMenu or class(BLTMenu)
 We inherit the BLTMenu class so we can use functions to create the items and that the menu will be easy to setup in general.  
 
 ```lua
-function MyMenu:Init(root)
+function MyMenu:Init(root, args)
     --do something
 end
 ```
@@ -85,18 +85,24 @@ If you want to have dynamically generated sub-menus, bear in mind that each and 
 
 ### Basic parameters
 
-- `name` Name of your menu, will be used to open the menu using managers.raid_menu:open_menu function  
+- `name` (string) - Name of your menu, will be used to open the menu using managers.raid_menu:open_menu function  
 
-- `name_id` Localization key of the text that will be used on the button of your menu  
+- `name_id` (string) - Localization key of the text that will be used on the button of your menu  
 
-- `inject_menu` The menu name that the button of the menu should be injected to, if you create an options menu, you should keep it blt_options.  
+- `inject_menu` (string) - The menu name that the button of the menu should be injected to, if you create an options menu, you should keep it blt_options.  
 
-- `class` The class we made at the beginning, we have to define it so the game can initialize the class and that our items would be created.  
+- `class` (BLTMenu) The class we made at the beginning, we have to define it so the game can initialize the class and that our items would be created.  
 
 ## Advanced parameters
 
-- `back_callback` Functions(separated by a space) that are defined in MenuCallbackHandler that would call when the menu gets closed(might be broken currently in raid), you can also create a function in the class named 'Close' this will be called whenever the menu gets actually closed.  
+- `inject_list` (boolean) default: false - Used to inject the button into a list(like in main menu or options menu start, blt_options for example is injected into 'raid_menu_left_options')  
 
-- `inject_list` Used to inject the button into a list(like in main menu or options menu start, blt_options for example is injected into 'raid_menu_left_options')  
+- `inject_after` (string) - Used by `inject_list` to determine after which button should the button be injected  
 
-- `inject_after` Used by inject_list to determine after which button should the button be injected  
+- `args` (table) - An arguments table, which gets passed as second parameter to `Init()` while creating the menu. you can pass whatever you want in this.  
+
+## Obsolete parameters
+
+- ~~`back_callback`~~ Use 'Close()' callback instead.  
+
+- ~~`focus_changed_callback`~~ Not implemented, bind dynamically created functions to your items at creation time for callbacks on value change instead. It's not the same, but should cover the same purpose.
