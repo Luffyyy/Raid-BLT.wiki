@@ -56,6 +56,14 @@ _Depends on `global_key`_
 - `save_path`  (string) - This path will only be used by the [Options-Module](Options-Module), if set [OPT]  
 _Does not affect `SavePath`!_
 
+- `cannot_be_disabled` (boolean) default: false - If set to true, the mod cannot be disabled [OPT]  
+
+- `auto_post_init`  (boolean) default: true - If set to true, the Raid-BLT will automatically call `BLTModExtended:PostInitModules()` with no params, while loading the mod [OPT]  
+
+- `early_init`  (boolean) default: false - If set to true, the all modules will be loaded while actually loading the mod [OPT]  
+_Virtually forces `cannot_be_disabled` to true by design, in some situations. Depends on a manual call of `BLTModExtended:PostInitModules(ignored_modules)` or `auto_post_init` being kept true. ignored_modules must be a table of strings or just nil_  
+
+- `ignore_errors` (boolean) default: false - If set to true, Raid-BLT wont output error if your xml tries to load any non-existing modules [OPT]  
 
 ### Advanced example:
 
@@ -74,17 +82,6 @@ _Does not affect `SavePath`!_
     ... module declarations go here ...
 </table>
 ```
-
-### Other attributes
-
-These attributes are used by the Baid-BLT itself, and should not be used by mod developers in most cases.
-
-- `cannot_be_disabled` (boolean) default: false - If set to true, the mod cannot be disabled [OPT]  
-
-- `auto_post_init`  (boolean) default: true - If set to true, the Raid-BLT will automatically call `BLTModExtended:PostInitModules()` with no params, while loading the mod [OPT]  
-
-- `early_init`  (boolean) default: false - If set to true, the all modules will be loaded while actually loading the mod [OPT]  
-_Virtually forces `cannot_be_disabled` to true by design, in some situations. Depends on a manual call of `BLTModExtended:PostInitModules(ignored_modules)` or `auto_post_init` being kept true. ignored_modules must be a table of strings or just nil_
 
 # Modules
 - [Classes](Classes-Module)
