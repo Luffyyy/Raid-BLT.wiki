@@ -17,7 +17,7 @@ This is the documentation for the Lua API of the Raid-BLT.
 	- [Files/IO Library](File-IO-Library)
 	- [Debug Console](Debug-Console)
 - Lua: General API
-	- [Creating Menus (BLTMenu & RaidMenuHelper)](Creating-Menus)
+	- [Creating Menus with BLTMenu & RaidMenuHelper](Creating-Menus)
 	- [Creating Menu Items with BLTMenu](Creating-Menu-Items)
 	- [Hooks](Hooks)
 	- [QuickMenu](QuickMenu)
