@@ -23,7 +23,8 @@ _do not use `\n` etc. here!_
 
 - `contact` (string) - Some form of contact details for your users to contact you from
 
-- `version` (string) - A version number that will displayed in the in-game mod manager
+- `version` (string) - A version number that will be displayed in the in-game mod manager  
+_will be overwritten by the auot_updates module, if used._
 
 ### Example:
 
