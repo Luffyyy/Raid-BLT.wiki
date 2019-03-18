@@ -2,10 +2,16 @@ This is the documentation for the Lua component of the Raid-BLT.
 This is a work-in-progress. some information might be out-of-date for now.
 Not all features are documented yet, too.
 
-- Mods
+- Mod Definition
 	- [Mod Definition File (mod.xml)](Mod-Definition-File-(mod.xml))
-	- [Automatic Updates](Automatic-Updates)
-	- [PaydayMods Manager](PaydayMods-Mod-Manager)
+- Modules
+	- [Classes](Classes-Module)
+	- [Hooks](Hooks-Module)
+	- [Keybinds](Keybinds-Module)
+	- [Localization](Localization-Module)
+	- [Menu](Menu-Module)
+	- [Options](Options-Module)
+	- [AutoUpdates](AutoUpdates-Module)
 - Globals
 	- [Global Variables](Global-Variables)
 	- [Global Functions](Global-Lua-Functions)
