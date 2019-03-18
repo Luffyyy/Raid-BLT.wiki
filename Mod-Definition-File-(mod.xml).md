@@ -86,12 +86,13 @@ _Does not affect any other errors_
 </table>
 ```
 
-# Modules
-- [Hooks](Hooks-Module)
-- [Localization](Localization-Module)
+# Modules  
+
+- [Hooks](Hooks-Module)  
+- [Keybinds](Keybinds-Module)  
+- [Localization](Localization-Module)  
 - [AutoUpdates](AutoUpdates-Module)  
 missing documentation:  
-- [Classes](Classes-Module)
-- [Keybinds](Keybinds-Module)
-- [Menu](Menu-Module)
-- [Options](Options-Module)
+- [Classes](Classes-Module)  
+- [Menu](Menu-Module)  
+- [Options](Options-Module)  
