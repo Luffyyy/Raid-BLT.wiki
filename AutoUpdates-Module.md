@@ -34,7 +34,7 @@ _Only optional when `provider` is `paydaymods`, in this case hashing will be use
 ### Other attributes
 
 - `hash_file` (string) -  [OPT/REQ]  
-_This attribute may be required, when used "paydaymods" provider in an assets/mod_overrides/ subfolder. Should be relative to the Raid root folder. (untested)_
+_This attribute may be required, when using "paydaymods" provider in an assets/mod_overrides/ subfolder. Should be relative to the RaidWW2 root folder. (untested)_
 
 - `important` (boolean) default: false - Forces a notification popup while checking for updates at startup before enabling other mods, when there is an update available [OPT]  
 _This is meant for the Raid-BLT's lua base, and should not be used by regular mods_
