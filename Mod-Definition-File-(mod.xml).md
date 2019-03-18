@@ -32,10 +32,7 @@ _do not use `\n` etc. here!_
         description="This is my awesome mod for Raid WW2!"
         author="MyName"
         contact="my@mail.com"
-        version="1.0"
-        image="myImage.png"
-        color="Color('ffffff')"
-        priority="0">
+        version="1.0">
     ...
 </table>
 ```
