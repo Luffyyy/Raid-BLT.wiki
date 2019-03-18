@@ -28,7 +28,7 @@ It is an array of Keybind-Elements.
 - `keybind_id` (string) - A unique id of your choice [REQUIRED]  
 
 - `name` (string) - The name of your keybind, shown in the options menu [REQUIRED]  
-_Can be localized, by setting `localize` to true_
+_Can be localized, by setting `localized` to true_
 
 - `script_path` (string) - Path to your lua file, that gets run on key press. relative to your mod directory [REQUIRED]  
 
