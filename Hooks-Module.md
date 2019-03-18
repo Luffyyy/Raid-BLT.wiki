@@ -5,9 +5,13 @@ It is an array of Hook-Elements and has no attributes at all.
 ### Declaration
 `<hooks />`
 
-### Attributes
+### Basic attributes
 
 - `directory` (string) - Directory/path relative to the mods directory which contains all the hooked files. [OPT]  
+
+### Advanced attributes
+
+- `post_init_clbk` (string) - Callback, which is called when post_init() is called (see [auto_post_init and early_init attributes](Mod-Definition-File-(mod.xml)#advanced-attributes)) [OPT]  
 
 ### Example
 
