@@ -44,4 +44,6 @@ _Virtually defaults to a "post" behaviour if unset_
 
 ## PersistScripts
 
-PersistScripts are deprecated. Use [mod.xml's `global_key`](Mod-Definition-File-(mod.xml)#advanced-attributes) attribute instead, if really needed.
+PersistScripts are deprecated.
+You should be able to work around this, using hook wildcards or [mod.xml advanced-attributes](Mod-Definition-File-(mod.xml)#advanced-attributes) attribute instead, if really needed.
+
