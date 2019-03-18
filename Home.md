@@ -4,8 +4,9 @@ _This is a work-in-progress. some information might be out-of-date for now._
 - XML: Mod Definition File
 	- [Mod Definition File (mod.xml)](Mod-Definition-File-(mod.xml))
 - XML: Mod Definition Modules
-	- [Hooks](Hooks-Module)
 	- [AutoUpdates](AutoUpdates-Module)
+	- [Hooks](Hooks-Module)
+	- [Localization](Localization-Module)
 - Lua: Magic Variables
 	- [Global Variables](Global-Variables)
 	- [Global Functions](Global-Lua-Functions)
@@ -23,13 +24,13 @@ _This is a work-in-progress. some information might be out-of-date for now._
 	- [Lua Networking](Lua-Networking)
 	- [Network Hooks](Lua-Networking-Hooks)
 
-- Outdated
+- Missin Documentation
 	- [Classes](Classes-Module)
 	- [Keybinds](Keybinds-Module)
-	- [Localization](Localization-Module)
 	- [Menu](Menu-Module)
 	- [Options](Options-Module)
 	- [Delayed Calls](Delayed-Calls)
+
 - Obsolete
 	- [Mod Definition File (mod.txt)](Mod-Definition-File-(mod.txt))
 	- [Automatic Updates (mod.txt)](Automatic-Updates-(mod.txt))
