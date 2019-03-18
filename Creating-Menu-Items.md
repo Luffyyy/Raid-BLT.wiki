@@ -29,7 +29,7 @@ There are parameters that most items have we will list them here:
 * `page` Used with tabs to determine if the item should be visible or not, if there is no page defined the item will not be touched.
 
 # Buttons
-there are a few buttons which are all called by self:[ButtonName] : `Button`, `RoundedButton` `LongRoundedButton` `RoundedButton2` `LongRoundedButton2`
+there are a few buttons which are all called by self:[ButtonName] : `MenuButton`, `Button`, `RoundedButton` `LongRoundedButton` `RoundedButton2` `LongRoundedButton2`
 1st rounded buttons are the ones without a background and 2nd are with.
 
 Buttons mostly need a text and a callback so for example(this should be in your menu class you made in the previous guide):
