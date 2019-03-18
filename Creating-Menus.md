@@ -3,7 +3,7 @@ In Raid the menu system has changed, the menu items from payday 2 are not used a
 so in Raid BLT we had to rework the custom menu creation.  
 
 # So let's begin:
-to create menus in Raid BLT you'll need to first of all hook into the script "lib/managers/menu/menucomponentmanager" in your mod.txt like so:  
+to create menus in Raid BLT you'll need to first of all hook into the script "lib/managers/menu/menucomponentmanager" in your mod.xml like so:  
 
 ```xml
 <table name="some mod name">
