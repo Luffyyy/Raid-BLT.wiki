@@ -41,10 +41,7 @@ _do not use `\n` etc. here!_
 ### Advanced attributes:
 
 - `color` (special) - A special string for the background color for this mod's tile in the Mods List.  
-_possible formats: (all 3 examples are white)_
-  - `1.0 1.0 1.0`
-  - `255 255 255`
-  - `Color('ffffff')`
+_example with white: `Color('ffffff')`_
 
 - `priority` (number) default: 0 - An integer up to 1000, that determines the order in which mods load. This should only be used for mods which act as dependencies for other mods.  
 _A higher number means earlier loading. The Raid-BLT itself has a priority of 1001, which is why you can't get any higher. You can load later than mods with a priority of 0, by using negative numbers, though. The only limit here is lua's number limit. If two mods have the same priority, the alphabetic order of the mod names decides, or eventually randomness_
