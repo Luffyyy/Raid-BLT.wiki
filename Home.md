@@ -1,9 +1,9 @@
 This is the documentation for the Lua API of the Raid-BLT.  
 _This is a work-in-progress. some information might be out-of-date for now._
 
-- Mod Definition
+- XML: Mod Definition File
 	- [Mod Definition File (mod.xml)](Mod-Definition-File-(mod.xml))
-- Modules
+- XML: Mod Definition Modules
 	- [Classes](Classes-Module)
 	- [Hooks](Hooks-Module)
 	- [Keybinds](Keybinds-Module)
@@ -11,20 +11,20 @@ _This is a work-in-progress. some information might be out-of-date for now._
 	- [Menu](Menu-Module)
 	- [Options](Options-Module)
 	- [AutoUpdates](AutoUpdates-Module)
-- Globals
+- Lua: Magic Variables
 	- [Global Variables](Global-Variables)
 	- [Global Functions](Global-Lua-Functions)
 	- [Files/IO Library](File-IO-Library)
 	- [Debug Console](Debug-Console)
-- Lua
+- Lua: General API
+	- [Creating Menus](Creating-Menus)
+	- [Creating Menu Items](Creating-Menu-Items)
 	- [Hooks](Hooks)
 	- [QuickMenu](QuickMenu)
 	- [JSON](json)
 	- [Notifications](Notifications)
 	- [Utilities](Utilities)
-	- [Creating Menus](Creating-Menus)
-	- [Creating Menu Items](Creating-Menu-Items)
-- Networking
+- Lua: Networking API
 	- [Lua Networking](Lua-Networking)
 	- [Network Hooks](Lua-Networking-Hooks)
 
