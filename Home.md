@@ -4,9 +4,9 @@ _This is a work-in-progress. some information might be out-of-date for now._
 - XML: Mod Definition File
 	- [Mod Definition File (mod.xml)](Mod-Definition-File-(mod.xml))
 - XML: Mod Definition Modules
-	- [AutoUpdates](AutoUpdates-Module)
 	- [Hooks](Hooks-Module)
 	- [Localization](Localization-Module)
+	- [AutoUpdates](AutoUpdates-Module)
 - Lua: Magic Variables
 	- [Global Variables](Global-Variables)
 	- [Global Functions](Global-Lua-Functions)
