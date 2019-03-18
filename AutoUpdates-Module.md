@@ -8,7 +8,7 @@ If you want to provide auto updates for your assets, just put another mod.xml wi
 
 ### Basic attributes
 
-- `provider` (string) - Can be `modworkshop` or `paydaymods` [REQ/OPT]  
+- `provider` (string) - Can either be `modworkshop` or `paydaymods` [REQ/OPT]  
 _Only [OPT] when being replaced by [`custom_provider`](AutoUpdates-Module#custom_provider-element-untested) element. (untested)_
 
 - `id` (string) - The unique paydaymods manager or modworkshop submission id of this mod [REQ]  
