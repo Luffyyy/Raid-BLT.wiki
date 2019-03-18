@@ -18,12 +18,12 @@ Contains the basic information of your mod as attributes, and is a list of Modul
 - `description` (string) - A description of your mod [OPT]  
 
 - `author` (string) - You, your collaborators, anybody who worked on the mod [OPT]  
-_do not use `\n` etc. here!_
+_Do not use `\n` etc. here!_
 
 - `contact` (string) - Some form of contact details for your users to contact you from [OPT]  
 
 - `version` (string) - A version number that will be displayed in the mods list [OPT]  
-_will be overwritten by the [AutoUpdates-Module](AutoUpdates-Module), if used._
+_Will be overwritten by the [AutoUpdates-Module](AutoUpdates-Module), if used._
 
 ### Basic example
 
@@ -63,7 +63,8 @@ _Does not affect `SavePath`!_
 - `early_init`  (boolean) default: false - If set to true, the all modules will be loaded while actually loading the mod [OPT]  
 _Virtually forces `cannot_be_disabled` to true by design, in some situations. Depends on a manual call of `BLTModExtended:PostInitModules(ignored_modules)` or `auto_post_init` being kept true. ignored_modules must be a table of strings or just nil_  
 
-- `ignore_errors` (boolean) default: false - If set to true, Raid-BLT wont output error if your xml tries to load any non-existing modules [OPT]  
+- `ignore_errors` (boolean) default: false - If set to true, the Raid-BLT will not output any error if your xml tries to load any non-existing modules [OPT]  
+_Does not affect any other errors_
 
 ### Advanced example:
 
