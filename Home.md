@@ -3,8 +3,7 @@ This is a work-in-progress. some information might be out-of-date for now.
 Not all features are documented yet, too.
 
 - Mods
-	- [Mod Definition File (mod.xml)](Mod-Definition-File-(mod.xml)) (recommended)
-	- [Old Mod Definition File (mod.txt)](Mod-Definition-File-(mod.txt))
+	- [Mod Definition File (mod.xml)](Mod-Definition-File-(mod.xml))
 	- [Automatic Updates](Automatic-Updates)
 	- [PaydayMods Manager](PaydayMods-Mod-Manager)
 - Globals
