@@ -9,7 +9,7 @@ It is an array of Hook-Elements and has no attributes at all.
 
 ```
 <hooks>
-    ... hook element definitions go here ...
+    ... hook element declarations go here ...
 </hooks>
 ```
 
