@@ -155,3 +155,7 @@ Use `false` if you wish to just type a name and description in.
 			}
 		]
 	}
+
+## Automatic Updates
+
+[Automatic Updates](Automatic-Updates-(mod.txt))
