@@ -57,15 +57,15 @@ _Can be localized, by setting `localized` to true_
 
 ### Obsolete attributes
 
-- ~~`callback` (string)~~ - Would optionally replace `script_path`, but can't be defined in an xml for now.
+- ~~`callback` (string)~~ _Would optionally replace `script_path`, but can't be defined in an xml for now_  
 
-- ~~`run_in_menu` (boolean) default: true~~ - Effectively does nothing, and will be force set to true
+- ~~`run_in_menu` (boolean) default: true~~ _Does effectively nothing, and will be force set to true_  
 
-- ~~`run_in_game` (boolean) default: true~~ - Effectively does nothing, and will be force set to true 
+- ~~`run_in_game` (boolean) default: true~~ _Does effectively nothing, and will be force set to true_  
 
-- ~~`description` (string) default: false~~ - Effectively does nothing
+- ~~`description` (string) default: false~~ _Does effectively nothing_  
 
-## Full Example
+## Full Example  
 
 ```xml
 <keybinds>
