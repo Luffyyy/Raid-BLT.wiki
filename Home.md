@@ -5,6 +5,7 @@ _This is a work-in-progress. some information might be out-of-date for now._
 	- [Mod Definition File (mod.xml)](Mod-Definition-File-(mod.xml))
 - XML: Mod Definition Modules
 	- [Hooks](Hooks-Module)
+	- [Keybinds](Keybinds-Module)
 	- [Localization](Localization-Module)
 	- [AutoUpdates](AutoUpdates-Module)
 - Lua: Magic Variables
@@ -26,7 +27,6 @@ _This is a work-in-progress. some information might be out-of-date for now._
 
 - Missin Documentation
 	- [Classes](Classes-Module)
-	- [Keybinds](Keybinds-Module)
 	- [Menu](Menu-Module)
 	- [Options](Options-Module)
 	- [Delayed Calls](Delayed-Calls)
