@@ -79,6 +79,8 @@ end)
 The most important part, without this the game has no idea what your class is for.
 In this part we hook into menu component manager(important class for menus) init function and in the function itself we create our menu.
 
+If you want to have dynamically generated sub-menus, bear in mind that each and every menu must have its own BLTMenu inheriting class! Otherwise each of your menus will appear in each other one, recursively.
+
 ## RaidMenuHelper:CreateMenu(parameters)
 
 ### Basic parameters
