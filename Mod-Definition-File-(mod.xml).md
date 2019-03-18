@@ -40,7 +40,7 @@ _do not use `\n` etc. here!_
 
 ### Advanced attributes:
 
-- `color` (special) - A special string for the background color for this mod's tile in the Mods List.  
+- `color` (color) - A special string for the background color for this mod's tile in the Mods List.  
 _example with white: `Color('ffffff')`_
 
 - `priority` (number) default: 0 - An integer up to 1000, that determines the order in which mods load. This should only be used for mods which act as dependencies for other mods.  
