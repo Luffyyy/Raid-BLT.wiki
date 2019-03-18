@@ -4,13 +4,6 @@ _This is a work-in-progress. some information might be out-of-date for now._
 - XML: Mod Definition File
 	- [Mod Definition File (mod.xml)](Mod-Definition-File-(mod.xml))
 - XML: Mod Definition Modules
-	- [Classes](Classes-Module)
-	- [Hooks](Hooks-Module)
-	- [Keybinds](Keybinds-Module)
-	- [Localization](Localization-Module)
-	- [Menu](Menu-Module)
-	- [Options](Options-Module)
-	- [AutoUpdates](AutoUpdates-Module)
 - Lua: Magic Variables
 	- [Global Variables](Global-Variables)
 	- [Global Functions](Global-Lua-Functions)
@@ -28,8 +21,16 @@ _This is a work-in-progress. some information might be out-of-date for now._
 	- [Lua Networking](Lua-Networking)
 	- [Network Hooks](Lua-Networking-Hooks)
 
-- Outdated/Obsolete
+- Outdated
+	- [Classes](Classes-Module)
+	- [Hooks](Hooks-Module)
+	- [Keybinds](Keybinds-Module)
+	- [Localization](Localization-Module)
+	- [Menu](Menu-Module)
+	- [Options](Options-Module)
+	- [AutoUpdates](AutoUpdates-Module)
+	- [Delayed Calls](Delayed-Calls)
+- Obsolete
 	- [Mod Definition File (mod.txt)](Mod-Definition-File-(mod.txt))
 	- [Automatic Updates (mod.txt)](Automatic-Updates-(mod.txt))
 	- [PaydayMods Mod Manager](PaydayMods-Mod-Manager)
-	- [Delayed Calls](Delayed-Calls)
