@@ -44,13 +44,9 @@ _format: "table:function"_
 
 _`BLTModExtended:PostInitModules()` bubbles down to each module's `:post_init()`. See [mod.xml's advanced-attributes](Mod-Definition-File-(mod.xml)#advanced-attributes) for more information_  
 
-### Obsolete attributes
-
-- `is_standalone` (boolean) default: true - Does effectively nothing. [OPT]  
-
 ### Untested attributes
 
-These are basically obsolete as well, just use multiple mod.xml files instead, as described on top of this site.  
+These are basically obsolete, just use multiple mod.xml files instead, as described on top of this site.  
 
 - `use_local_dir` (boolean) default: true -  [OPT]  
 
@@ -65,6 +61,10 @@ These are basically obsolete as well, just use multiple mod.xml files instead, a
 - `manual_check` (boolean) default: false -  [OPT]  
 
 - `dont_delete` (boolean) default: false  -  [OPT]  
+
+### Obsolete attributes
+
+- `is_standalone` (boolean) default: true - Does effectively nothing. [OPT]  
 
 ## custom_provider element (untested)
 
