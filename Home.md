@@ -1,6 +1,5 @@
-This is the documentation for the Lua component of the Raid-BLT.
-This is a work-in-progress. some information might be out-of-date for now.
-Not all features are documented yet, too.
+This is the documentation for the Lua API of the Raid-BLT.  
+_This is a work-in-progress. some information might be out-of-date for now._
 
 - Mod Definition
 	- [Mod Definition File (mod.xml)](Mod-Definition-File-(mod.xml))
