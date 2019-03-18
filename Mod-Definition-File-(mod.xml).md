@@ -23,7 +23,7 @@ _do not use `\n` etc. here!_
 - `contact` (string) - Some form of contact details for your users to contact you from
 
 - `version` (string) - A version number that will be displayed in the mods list  
-_will be overwritten by the AutoUpdates module, if used._
+_will be overwritten by the [AutoUpdates-Module](AutoUpdates-Module), if used._
 
 ### Basic example
 
@@ -54,7 +54,7 @@ _If existing, see below!_
 - `merge_global` (boolean) default: false - If set to true, the Raid-BLT will assume the above defined already existing variable is a table, and will then merge this mod instance **with all its functions** into it.  
 _Depends on `global_key`_
 
-- `save_path`  (string) - This path will only be used by the Options-Module, if set.  
+- `save_path`  (string) - This path will only be used by the [Options-Module](Options-Module), if set.  
 _Does not affect `SavePath`!_
 
 
