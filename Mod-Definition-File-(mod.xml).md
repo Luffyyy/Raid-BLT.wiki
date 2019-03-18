@@ -89,8 +89,8 @@ _Does not affect any other errors_
 # Modules
 - [Hooks](Hooks-Module)
 - [Localization](Localization-Module)
-- [AutoUpdates](AutoUpdates-Module)
-missing:
+- [AutoUpdates](AutoUpdates-Module)  
+missing documentation:  
 - [Classes](Classes-Module)
 - [Keybinds](Keybinds-Module)
 - [Menu](Menu-Module)
