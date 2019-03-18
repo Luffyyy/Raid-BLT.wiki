@@ -30,12 +30,12 @@ _will be overwritten by the AutoUpdates module, if used._
 
 ```
 <table
-        name="MyMod"
-        description="This is my awesome mod for Raid WW2!"
+        name="MyBasicMod"
+        description="This is my basic mod for Raid WW2!"
         author="MyName"
         contact="my@mail.com"
         version="1.0">
-    ...
+    ... module declarations go here ...
 </table>
 ```
 
@@ -49,20 +49,38 @@ _A higher number means earlier loading. The Raid-BLT itself has a priority of 10
 
 - `min_blt_version`  (number) default: 0 - If set, set mod will keep disabled until the installed Raid-BLT is updated
 
-- `save_path`  (string) - This path will be used by the options module, if set.  
-_Does not affect `SavePath`!_
-
 - `global_key` (string) - Raid-BLT will use this name to register your BLTModExtended instance under this global variable, if not existing.  
 _If existing, see below!_
 
 - `merge_global` (boolean) default: false - If set to true, the Raid-BLT will assume the above defined already existing variable is a table, and will then merge this mod instance **with all its functions** into it.  
 _Depends on `global_key`_
 
+- `save_path`  (string) - This path will only be used by the Options-Module, if set.  
+_Does not affect `SavePath`!_
+
 - ~~`image` (string) - A path to a .png, .tga, or .dds file to be used as the image for this mod, relative to your mod folder~~  
 _not working for now_
 
 - ~~`dependencies`~~  
 _are these actually working in mod.xml? If yes, how to define a xml attribute so it gets parsed as table?_
+
+### Advanced example:
+
+```
+<table
+        name="MyAdvancedMod"
+        description="This is my advanced mod for Raid WW2!"
+        author="MyName"
+        contact="my@mail.com"
+        version="1.0"
+        color="Color('ffffff')"
+        priority="100"
+        min_blt_version="1.35"
+        global_key="MyAdvancedMod"
+        merge_global="true">
+    ... module declarations go here ...
+</table>
+```
 
 ### Other attributes
 
