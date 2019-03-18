@@ -1,7 +1,7 @@
 
 ***
 
-**Usage of mod.txt is deprecated. You should use/migrate to [mod.xml](Mod-Definition-File-(mod.xml)) format and use it's AutoUpdates-Module, instead.**
+**Usage of mod.txt is deprecated. You should use/migrate to [mod.xml](Mod-Definition-File-(mod.xml)) format and use it's [AutoUpdates-Module](AutoUpdates-Module), instead.**
 
 ***
 
