@@ -1,4 +1,6 @@
-This is the documentation for the Lua component of the Payday 2 BLT. All of the included Lua libraries are documented here, so that you can learn how to use them.  
+This is the documentation for the Lua component of the Raid-BLT.
+This is a work-in-progress. some information might be out-of-date for now.
+Not all features are documented yet, too.
 
 - Mods
 	- [Mod Definition File](Mod-Definition-File-(mod.txt))
