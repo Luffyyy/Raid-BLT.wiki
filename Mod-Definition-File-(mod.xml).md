@@ -102,3 +102,4 @@ missing documentation:
 - [Classes](Classes-Module)  
 - [Menu](Menu-Module)  
 - [Options](Options-Module)  
+- [ScriptReplacements](ScriptReplacements-Module)
