@@ -5,6 +5,10 @@ It is an array of Hook-Elements and has no attributes at all.
 ### Declaration
 `<hooks />`
 
+### Attributes
+
+- `directory` (string) - Directory/path relative to the mods directory which contains all the hooked files. [OPT]  
+
 ### Example
 
 ```
@@ -21,13 +25,15 @@ It is an array of Hook-Elements and has no attributes at all.
 
 ### Attributes
 
-- `source_file` (string) - The RAIDWW2 script file to run the script in `file` after. Wildcard: `*`.  
+- `source_file` (string) - The RAIDWW2 script file to run the script in `file` after. [REQ]  
+_Wildcard: `*`_  
 _legacy alias: `hook_id`_  
 
-- `file` (string) - The path to your Lua script to run. This is relative to your mod folder.  
+- `file` (string) - The path to your Lua script to run. This is relative to your mod folder [REQ]  
 _legacy alias: `script_path`_  
 
-- `type` (string) - Set to "pre", if you want your `file` to run **before** the vanilla script
+- `type` (string) - Set to "pre", if you want your `file` to run **before** the vanilla script [OPT]  
+_Virtually defaults to a "post" behaviour if unset_
 
 ### Examples
 
