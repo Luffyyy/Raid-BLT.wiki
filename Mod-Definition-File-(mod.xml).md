@@ -1,5 +1,5 @@
-Your mod definition file is what the Raid-BLT uses to load your mod. It is a xml-file in your mod directory.  
-To setup your definition, simply create a text file `mod.xml` in your mod directory, and setup your required basic details, hooks, persist-scripts, and keybinds.  
+Your mod definition file is what the Raid-BLT uses to load your mod. It's an xml-file in your mod directory.  
+To setup your definition, simply create a text file, called `mod.xml` in your mods root directory as shown below.  
 
 ## Base Mod Definition
 
