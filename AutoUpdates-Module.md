@@ -66,7 +66,7 @@ These are basically obsolete, just use multiple mod.xml files instead, as descri
 
 ### Obsolete attributes
 
-- ~~`is_standalone` (boolean) default: true~~ - Does effectively nothing  
+- ~~`is_standalone` (boolean) default: true~~ _Does effectively nothing_  
 
 ## custom_provider element (untested)
 
