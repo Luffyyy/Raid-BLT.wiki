@@ -9,12 +9,12 @@ If you want to provide auto updates for your assets, just put another mod.xml wi
 ### Basic attributes
 
 - `provider` (string) - Can be `modworkshop` or `paydaymods` [REQ/OPT]  
-_Only being replaced by `custom_provider` element, makes it [OPT]. (untested)_
+_Only [OPT] when being replaced by `custom_provider` element. (untested)_
 
 - `id` (string) - The unique paydaymods manager or modworkshop submission id of this mod [REQ]  
 
 - `version` (string) - The version, that is used to match the online version with. [REQ/OPT]  
-_Only optional when `provider` is `paydaymods`, in this case hashing will be used instead_
+_Only [OPT] when `provider` is `paydaymods`, in this case hashing will be used instead_
 
 ### Basic examples
 
