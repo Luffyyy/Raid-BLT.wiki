@@ -1,0 +1,58 @@
+
+A Localization-Module defines the languages, your mod provides json-files for.  
+It is an array of Loc-Elements.
+
+### Declaration
+```xml
+<localization />
+```
+
+### Basic attributes
+
+- `directory` (string) - Directory/path relative to the mods directory which contains all the hooked files [REQ]  
+
+- `default` (string) - Defines the default file to use as fallback, when there are missing translations requested [OPT]  
+_Defaults to the very first one defined, if not set_
+
+### Basic example
+
+```xml
+<localization directory="Loc/" default="english.json">
+    ... loc-element declarations go here ...
+</localization>
+```
+
+## Loc-Element
+
+### Declaration
+
+```xml
+<loc />
+```
+or
+```xml
+<localization />
+```
+_(works too, but still has to be nested inside another <localization /> module as described above!)_
+
+### Attributes
+
+- `language` (string) - The RAIDWW2 script file to run the script in `file` after. [REQ]  
+
+- `file` (string) - The path to your Lua script to run. This is relative to your mod folder [REQ]  
+
+### Example
+
+```xml
+<loc language="german" file="german.json" />
+```
+
+## Full Example
+
+```xml
+<localization directory="Loc/" default="english.json">
+    <loc language="english" file="english.json" />
+    <loc language="german" file="german.json" />
+    <loc language="russian" file="russian.json" />
+</localization>
+```
