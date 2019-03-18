@@ -1,5 +1,4 @@
 This is the documentation for the Lua API of the Raid-BLT.  
-_This is a work-in-progress. some information might be out-of-date for now._
 
 - XML: Mod Definition File
 	- [Mod Definition File (mod.xml)](Mod-Definition-File-(mod.xml))
