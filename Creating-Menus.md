@@ -2,7 +2,7 @@ In Raid the menu system has changed, the menu items from payday 2 are not used a
 
 so in Raid BLT we had to rework the custom menu creation.  
 
-# BLTMenu Class and RaidMenuHelper:CreateMenu()
+# BLTMenu and RaidMenuHelper
 to create menus in Raid BLT you'll need to first of all hook into the script "lib/managers/menu/menucomponentmanager" in your mod.xml like so:  
 
 ```xml
@@ -50,7 +50,7 @@ end
 
 The function where you would create your items, can be removed if you create the items using your mod.xml file  
 
-**More possible functions:**
+**Other possible functions:**
 
 ```lua
 function MyMenu:Close()
@@ -78,6 +78,8 @@ end)
 
 The most important part, without this the game has no idea what your class is for.
 In this part we hook into menu component manager(important class for menus) init function and in the function itself we create our menu.
+
+### RaidMenuHelper:CreateMenu arguments
 
 * `name` Name of your menu, will be used to open the menu using managers.raid_menu:open_menu function  
 
