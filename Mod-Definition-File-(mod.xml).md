@@ -47,7 +47,7 @@ _A higher number means earlier loading. The Raid-BLT itself has a priority of 10
 - `min_blt_version`  (number) default: 0 - If set, set mod will keep disabled until the installed Raid-BLT is updated
 
 - `save_path`  (string) - This path will be used by the options module, if set.  
-_Relative to `mods/` ! Does not affect `SavePath`!_
+_Does not affect `SavePath`!_
 
 - `global_key` (string) - Raid-BLT will use this name to register your BLTModExtended instance under this global variable, if not existing.  
 _If existing, see below!_
