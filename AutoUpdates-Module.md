@@ -50,23 +50,23 @@ _`BLTModExtended:PostInitModules()` bubbles down to each module's `:post_init()`
 
 These are basically obsolete, just use multiple mod.xml files instead, as described on top of this site.  
 
-- `use_local_dir` (boolean) default: true -  [OPTIONAL]  
+- `use_local_dir` (boolean) default: true [OPTIONAL]  
 
-- `use_local_path` (boolean) default: true -  [OPTIONAL]  
+- `use_local_path` (boolean) default: true [OPTIONAL]  
 
-- `folder_name` (string) -  [OPTIONAL]  
+- `folder_name` (string) [OPTIONAL]  
 
-- `install_directory` (string) -  [OPTIONAL]  
+- `install_directory` (string) [OPTIONAL]  
 
-- `version_file` (string) -  [OPTIONAL]  
+- `version_file` (string) [OPTIONAL]  
 
-- `manual_check` (boolean) default: false -  [OPTIONAL]  
+- `manual_check` (boolean) default: false [OPTIONAL]  
 
-- `dont_delete` (boolean) default: false  -  [OPTIONAL]  
+- `dont_delete` (boolean) default: false [OPTIONAL]  
 
 ### Obsolete attributes
 
-- ~~`is_standalone` (boolean)~~ default: true - Does effectively nothing. [OPTIONAL]  
+- ~~`is_standalone` (boolean) default: true~~ - Does effectively nothing  
 
 ## custom_provider element (untested)
 
