@@ -1,7 +1,7 @@
 
 An AutoUpdates-Module defines the data, the Raid-CLT should fetch automatic updates for this mod from.  
 Be aware that having multiple AutoUpdate-Modules defined is obsolete!
-If you want to provide auto updates for your assets, just put another mod.xml with an AutoUpdates-Module into the `assets/mod_overrides/MyMod/` folder as well. Yes it's that simple! :)
+If you want to provide auto updates for your assets, just put another mod.xml with an AutoUpdates-Module and the 3 basic attributes into the `assets/mod_overrides/MyMod/` folder as well. Yes it's that simple! :)
 
 ### Declaration
 `<auto_updates />`
