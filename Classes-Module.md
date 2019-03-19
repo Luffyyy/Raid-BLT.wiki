@@ -2,6 +2,8 @@
 A Classes-Module registers custom classes at the Raid-BLT.  
 It is an array of Class-Elements.  
 
+Each of these class files will be run at initialization time of your mod, so while parsing the xml. Therefore you should put them BEFORE your hook-declarations.
+
 ### Declaration
 ```xml
 <classes />
