@@ -94,12 +94,12 @@ _Does not affect any other errors_
 
 # Modules  
 
+- [Classes](Classes-Module)  
 - [Hooks](Hooks-Module)  
 - [Keybinds](Keybinds-Module)  
 - [Localization](Localization-Module)  
 - [AutoUpdates](AutoUpdates-Module)  
 missing documentation:  
-- [Classes](Classes-Module)  
 - [Menu](Menu-Module)  
 - [Options](Options-Module)  
 - [ScriptReplacements](ScriptReplacements-Module)
