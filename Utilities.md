@@ -32,7 +32,7 @@ Saves all contents of the specified table to the file specified. The file will b
 ### Parameters
 
 - `tbl` The table to save to a file.  
-- `file` The path and name of the file to save the table contents to, relative to PAYDAY 2 directory.  
+- `file` The path and name of the file to save the table contents to, relative to the Raid WW2 root directory.  
 
 ```lua
 SaveTable(MenuManager, "menu_manager.txt")
