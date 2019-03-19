@@ -3,11 +3,11 @@ This is the documentation for the Mods API of the Raid-BLT (Lua & XML).
 - XML: Mod Definition File
 	- [Mod Definition File (mod.xml)](Mod-Definition-File-(mod.xml))
 - XML: Mod Definition Modules
+	- [Classes-Module](Classes-Module)
 	- [Hooks-Module](Hooks-Module)
 	- [Keybinds-Module](Keybinds-Module)
 	- [Localization-Module](Localization-Module)
 	- [AutoUpdates-Module](AutoUpdates-Module)
-	- [Classes-Module](Classes-Module) (Missing Documentation)
 	- [Menu-Module](Menu-Module) (Missing Documentation)
 	- [Options-Module](Options-Module) (Missing Documentation)
 	- [ScriptReplacements-Module](ScriptReplacements-Module) (Missing Documentation)
