@@ -1,6 +1,6 @@
 
-A Classes-Module registers custom classes at the Raid-BLT
-It is an array of Class-Elements.
+A Classes-Module registers custom classes at the Raid-BLT.  
+It is an array of Class-Elements.  
 
 ### Declaration
 ```xml
