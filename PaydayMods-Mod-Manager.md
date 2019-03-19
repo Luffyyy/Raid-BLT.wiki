@@ -1,5 +1,5 @@
 
-The PaydayMods Mod Manager is what allows for all mods using the Payday 2 BLT and Raid-BLT to take advantage of the automatic updates system.
+The PaydayMods Mod Manager is what allows for all mods using the Payday 2 BLT and Raid-BLT to take advantage of the automatic updates system. (there's also mws though)
 This is what is used to publish new versions of your mod to your users without them having to manually download and install a new version.
 
 ## For Developers
