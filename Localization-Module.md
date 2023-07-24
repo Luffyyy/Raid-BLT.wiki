@@ -51,8 +51,12 @@ _(works too, but still has to be nested inside another <localization /> module a
 
 ```xml
 <localization directory="Loc/" default="english.json">
-    <loc language="english" file="english.json" />
-    <loc language="german" file="german.json" />
-    <loc language="russian" file="russian.json" />
+	<loc file="chinese_simplified.json" language="chinese_simplified"/>
+	<loc file="english.json" language="english"/>
+	<loc file="french.json" language="french"/>
+	<loc file="german.json" language="german"/>
+	<loc file="italian.json" language="italian"/>
+	<loc file="russian.json" language="russian"/>
+	<loc file="spanish.json" language="spanish"/>
 </localization>
 ```
