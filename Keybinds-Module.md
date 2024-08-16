@@ -46,6 +46,11 @@ _Can be localized, by setting `localized` to true_
 
 - `localized` (boolean) default: false - Decides if `name` will be localized, as defined in Localization-Module [OPTIONAL]  
 
+- `desc` (string) - The description of your keybind, shown in the options menu [REQUIRED]  
+_Can be localized, by setting `localize_desc` to true_
+
+- `localize_desc` (boolean) default: false - Decides if `desc` will be localized, as defined in Localization-Module [OPTIONAL] 
+
 ```xml
 <keybind
         keybind_id="my_mod_hotkey1"
@@ -62,8 +67,6 @@ _Can be localized, by setting `localized` to true_
 - ~~`run_in_menu` (boolean) default: true~~ _Does effectively nothing, and will be force set to true_  
 
 - ~~`run_in_game` (boolean) default: true~~ _Does effectively nothing, and will be force set to true_  
-
-- ~~`description` (string) default: false~~ _Does effectively nothing_  
 
 ## Full Example  
 
