@@ -27,6 +27,8 @@ There are parameters that most items have we will list them here:
 * `enabled` Should the item be enabled, if disabled the item will not do anything, true or false*
 * `background_color` Background color of the item*
 * `page` Used with tabs to determine if the item should be visible or not, if there is no page defined the item will not be touched.
+* `desc` Used to show a more detailed description of the hovered menu item
+* `localize_desc` Should the text that was given be localized, true or false[true by default]
 
 # Buttons
 there are a few buttons which are all called by self:[ButtonName] : `MenuButton`, `Button`, `RoundedButton` `LongRoundedButton` `RoundedButton2` `LongRoundedButton2`
