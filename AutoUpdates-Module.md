@@ -1,7 +1,7 @@
 
-An AutoUpdates-Module defines the data, the Raid-CLT should fetch automatic updates for this mod from.  
+An AutoUpdates-Module defines the data, the Raid-BLT should fetch automatic updates for this mod from.  
 Be aware that having multiple AutoUpdate-Modules defined is obsolete!
-If you want to provide auto updates for your assets, just put another mod.xml with an AutoUpdates-Module and the 3 basic attributes into the `assets/mod_overrides/MyMod/` folder as well. Yes it's that simple! :)
+If you want to provide auto updates for your assets, just put another mod.xml with an AutoUpdates-Module and the 3 basic attributes into the `mods/MyModAssets/` folder as well. Yes it's that simple! :)
 
 ### Declaration
 ```xml
@@ -10,13 +10,11 @@ If you want to provide auto updates for your assets, just put another mod.xml wi
 
 ### Basic attributes
 
-- `provider` (string) - Needs to be `modworkshop` [REQUIRED/OPTIONAL]  
-_Only [OPTIONAL] when being replaced by [`custom_provider`](AutoUpdates-Module#custom_provider-element-untested) element. (untested)_
+- `provider` (string) - Needs to be `modworkshop` [REQUIRED]
 
 - `id` (string) - The unique paydaymods manager or modworkshop submission id of this mod [REQUIRED]  
 
-- `version` (string) - The version, that is used to match the online version with. [REQUIRED/OPTIONAL]  
-_Only [OPTIONAL] when `provider` is `paydaymods`, in this case hashing will be used instead_
+- `version` (string) - The version, that is used to match the online version with. [REQUIRED]
 
 ### Basic examples
 
