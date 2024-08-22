@@ -12,7 +12,7 @@ If you want to provide auto updates for your assets, just put another mod.xml wi
 
 - `provider` (string) - Needs to be `modworkshop` [REQUIRED]
 
-- `id` (string) - The unique paydaymods manager or modworkshop submission id of this mod [REQUIRED]  
+- `id` (string) - The unique modworkshop submission id of this mod [REQUIRED]  
 
 - `version` (string) - The version, that is used to match the online version with. [REQUIRED]
 
