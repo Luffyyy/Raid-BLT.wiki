@@ -10,7 +10,7 @@ If you want to provide auto updates for your assets, just put another mod.xml wi
 
 ### Basic attributes
 
-- `provider` (string) - Can either be `modworkshop` or `paydaymods` [REQUIRED/OPTIONAL]  
+- `provider` (string) - Needs to be `modworkshop` [REQUIRED/OPTIONAL]  
 _Only [OPTIONAL] when being replaced by [`custom_provider`](AutoUpdates-Module#custom_provider-element-untested) element. (untested)_
 
 - `id` (string) - The unique paydaymods manager or modworkshop submission id of this mod [REQUIRED]  
@@ -27,16 +27,7 @@ _Only [OPTIONAL] when `provider` is `paydaymods`, in this case hashing will be u
         version="1.0"/>
 ```
 
-```xml
-<auto_updates
-        provider="paydaymods"
-        id="my_mod"/>
-```
-
 ### Other attributes
-
-- `hash_file` (string) -  [OPTIONAL/REQUIRED]  
-_This attribute may be [REQUIRED], when using "paydaymods" provider in an assets/mod_overrides/ subfolder. Should be relative to the RaidWW2 root folder. (untested)_
 
 - `important` (boolean) default: false - Forces a notification popup while checking for updates at startup before enabling other mods, when there is an update available [OPTIONAL]  
 _This is meant for the Raid-BLT's lua base, and should not be used by regular mods_
@@ -67,40 +58,3 @@ These are basically obsolete, just use multiple mod.xml files instead, as descri
 ### Obsolete attributes
 
 - ~~`is_standalone` (boolean) default: true~~ _Does effectively nothing_  
-
-## custom_provider element (untested)
-
-### Declaration
-```xml
-<custom_provider />
-```
-
-### Attributes
-
-- `check_func` (string) - Callback [OPTIONAL]  
-_Format: "Table:Function"_  
-
-- `download_file_func` (string) - Callback [OPTIONAL]  
-_Format: "Table:Function"_  
-
-- `check_url` (string) -  [OPTIONAL]  
-
-- `version_api_url` (string) -  [OPTIONAL]  
-
-- `get_files_url` (string) -  [OPTIONAL]  
-
-- `download_file_func` (string) -  [OPTIONAL]  
-
-- `page_url` (string) -  [OPTIONAL]  
-
-- `download_url` (string) -  [OPTIONAL]  
-
-### Example
-
-```xml
-<auto_updates
-        id="12345"
-        version="1.0">
-    <custom_provider .../>
-</auto_updates>
-```
